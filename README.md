@@ -307,4 +307,3 @@ SOFTWARE.
 
 ## 👤 Autor
 
-**EduValida** · [github.com/EduValida](https://github.com/EduValida)
