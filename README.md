@@ -24,7 +24,7 @@ Dado o JSON produzido por um modelo (um item por conhecimento do roadmap, classi
 - [Saídas geradas](#-saídas-geradas)
 - [Métricas](#-métricas)
 - [Exemplo de dados](#-exemplo-de-dados)
-- [Pontos de atençãi](#-pontos-de-atenção)
+- [Pontos de atenção](#-pontos-de-atenção)
 - [Contribuindo](#-contribuindo)
 - [Licença](#-licença)
 
@@ -103,11 +103,6 @@ Arquivos de apoio e dados de exemplo:
 
 - **Python 3.10+** (o código usa a sintaxe `list[dict]` e `X | None`)
 - Nenhuma dependência externa: apenas a biblioteca padrão
-
-```bash
-git clone https://github.com/EduValida/AI-Output-Validation.git
-cd AI-Output-Validation
-```
 
 ## ▶️ Uso
 
@@ -285,7 +280,7 @@ Para testar rapidamente:
 
 MIT License
 
-Copyright (c) 2026 EduValida
+Copyright (c) 2026 Anonymous Authors.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -304,6 +299,4 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-## 👤 Autor
 
